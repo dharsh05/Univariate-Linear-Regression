@@ -14,19 +14,15 @@ To implement univariate Linear Regression to fit a straight line using least squ
 5.	Use the slope m and the y -intercept to form the equation of the line.
 6.	Obtain the straight line equation Y=mX+b and plot the scatterplot.
 ## Program
-```
+
+<img width="618" height="492" alt="image" src="https://github.com/user-attachments/assets/1655a805-293b-402a-adcb-2d57c8bfe916" />
 
 
-
-
-
-
-```
 ## Output
-</br>
-</br>
-</br>
-</br>
+<img width="1540" height="832" alt="image" src="https://github.com/user-attachments/assets/7fa9f344-3692-4e58-921a-9bbde8a1717f" />
+<img width="1685" height="650" alt="image" src="https://github.com/user-attachments/assets/a2374465-3570-4780-a125-e352d0b2db69" />
+
+
 
 ## Result
 Thus the univariate Linear Regression was implemented to fit a straight line using least squares.
