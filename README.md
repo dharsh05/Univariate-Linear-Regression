@@ -20,6 +20,7 @@ To implement univariate Linear Regression to fit a straight line using least squ
 
 ## Output
 <img width="1540" height="832" alt="image" src="https://github.com/user-attachments/assets/7fa9f344-3692-4e58-921a-9bbde8a1717f" />
+
 <img width="1685" height="650" alt="image" src="https://github.com/user-attachments/assets/a2374465-3570-4780-a125-e352d0b2db69" />
 
 
